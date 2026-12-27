@@ -1,2 +1,0 @@
-# Studu3
-Pakaka
